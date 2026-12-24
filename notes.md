@@ -90,6 +90,7 @@
    `upload_max_filesize` and `post_max_size`.
 
 ## Task 7: attack table
+
 | # | What I did | What happened | Code that stopped it |
 | --- | --- | --- | --- |
 | 1 | Added an event with title `<img src=x onerror=alert(1)>` | Shown literally as text; no alert popup ran | `e()` (`htmlspecialchars`) when printing in `events.php` |
